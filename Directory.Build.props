@@ -1,0 +1,12 @@
+﻿<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>0.0.1</Version>
+    <Authors>Sergio Hernandez</Authors>
+    <RepositoryUrl>https://github.com/shernandezp/Common.Mediator.git</RepositoryUrl>
+    <Copyright>Copyright © 2026, Sergio Hernandez. All rights reserved.</Copyright>
+  </PropertyGroup>
+</Project>

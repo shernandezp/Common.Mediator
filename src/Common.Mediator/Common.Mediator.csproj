@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>Common.Mediator</PackageId>
+    <Authors>Sergio Hernandez</Authors>
+    <Company>Sergio Hernandez</Company>
+    <Description>A lightweight, high-performance mediator implementation for .NET. Supports request/response, commands, queries, notifications, and pipeline behaviors with compiled expression tree dispatch.</Description>
+    <PackageTags>mediator;cqrs;pipeline;request;notification;handler</PackageTags>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageLicenseFile>LICENSE.md</PackageLicenseFile>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\LICENSE.md" Pack="true" PackagePath="" />
+    <None Include="..\..\README.md" Pack="true" PackagePath="" />
+  </ItemGroup>
+
+</Project>
